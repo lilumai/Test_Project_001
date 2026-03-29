@@ -11,7 +11,7 @@ import streamlit as st
 import random
 
 st.title('Test Streamlit')
-st.writr('Hello world')
+st.write('Hello world')
 
 if st.button('Generate Random Number'):
     random_number = random.randint(0, 100)
